@@ -1,0 +1,8 @@
+.git
+.gitignore
+generated_letters
+uploads
+storage/generated_letters
+storage/uploads
+node_modules
+vendor
